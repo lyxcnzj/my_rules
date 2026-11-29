@@ -1,37 +1,37 @@
 payload:
   # HSBC Hong Kong
-  - +.hsbc.com
-  - +.hsbc.com.cn
-  - +.hsbc.com.hk
-  - +.hsbcapi.com
-  - +.hsbcdynamic.com
-  - +.hsbcgroup.com
-  - +.hsbcnet.com
-  - +.hsbcnet.com.hk
-  - +.myhsbc.com
-  - +.mobile.hsbc
+  - DOMAIN-SUFFIX,hsbc.com
+  - DOMAIN-SUFFIX,hsbc.com.cn
+  - DOMAIN-SUFFIX,hsbc.com.hk
+  - DOMAIN-SUFFIX,hsbcapi.com
+  - DOMAIN-SUFFIX,hsbcdynamic.com
+  - DOMAIN-SUFFIX,hsbcgroup.com
+  - DOMAIN-SUFFIX,hsbcnet.com
+  - DOMAIN-SUFFIX,hsbcnet.com.hk
+  - DOMAIN-SUFFIX,myhsbc.com
+  - DOMAIN-SUFFIX,mobile.hsbc
 
   # ZA Bank
-  - +.za.group
-  - +.zajourney.com
-  - +.zafinsvc.com
+  - DOMAIN-SUFFIX,za.group
+  - DOMAIN-SUFFIX,zajourney.com
+  - DOMAIN-SUFFIX,zafinsvc.com
 
   # EleBank
-  - +.airstarbank.com
-  - +.airstarbank.com.hk
-  - +.elebank.com
-  - +.elebank.com.hk
+  - DOMAIN-SUFFIX,airstarbank.com
+  - DOMAIN-SUFFIX,airstarbank.com.hk
+  - DOMAIN-SUFFIX,elebank.com
+  - DOMAIN-SUFFIX,elebank.com.hk
 
   # Ant Bank / AlipayHK
-  - +.antbank.hk
-  - +.antbank.com.hk
-  - +.alipayhk.com
-  - +.alipay.hk
-  - +.alipay.com.hk
-  - +.antgroup.com
-  - +.antfin.com
+  - DOMAIN-SUFFIX,antbank.hk
+  - DOMAIN-SUFFIX,antbank.com.hk
+  - DOMAIN-SUFFIX,alipayhk.com
+  - DOMAIN-SUFFIX,alipay.hk
+  - DOMAIN-SUFFIX,alipay.com.hk
+  - DOMAIN-SUFFIX,antgroup.com
+  - DOMAIN-SUFFIX,antfin.com
 
   # iFast GB Bank
-  - +.ifastgb.com
+  - DOMAIN-SUFFIX,ifastgb.com
 
   
