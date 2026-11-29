@@ -13,11 +13,6 @@ payload:
   - DOMAIN-SUFFIX,wise.com
   - DOMAIN-SUFFIX,transferwise.com
 
-  # US Wi-Fi Calling
-  - DOMAIN-SUFFIX,mcc310.pub.3gppnetwork.org
-  - DOMAIN-SUFFIX,epc.att.net
-  - DOMAIN-SUFFIX,epc.att-idns.net
-  
   # PT
   # - DOMAIN-SUFFIX,m-team.cc
   # - DOMAIN-SUFFIX,m-team.io
