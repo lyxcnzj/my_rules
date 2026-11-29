@@ -17,3 +17,6 @@ payload:
 
   # ReSend
   - DOMAIN-SUFFIX,resend.com
+
+  # DeepSeek
+  - DOMAIN-SUFFIX,deepseek.com
