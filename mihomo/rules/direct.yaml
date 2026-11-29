@@ -1,17 +1,17 @@
 payload:
   # 个人
-  - +.20061222.xyz
-  - +.6888880.xyz
-  - +.jia.lv
-  - +.estudy.cn
-  - +.52pojie.cn
-  - +.omarea.com
-  - +.services.googleapis.cn
-  - +.xn--ngstr-lra8j.com
+  - DOMAIN-SUFFIX,20061222.xyz
+  - DOMAIN-SUFFIX,6888880.xyz
+  - DOMAIN-SUFFIX,jia.lv
+  - DOMAIN-SUFFIX,estudy.cn
+  - DOMAIN-SUFFIX,52pojie.cn
+  - DOMAIN-SUFFIX,omarea.com
+  - DOMAIN-SUFFIX,services.googleapis.cn
+  - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 
     # 金融
-  - +.wise.com
-  - +.transferwise.com
+  - DOMAIN-SUFFIX,wise.com
+  - DOMAIN-SUFFIX,transferwise.com
 
   # US Wi-Fi Calling
   - DOMAIN-SUFFIX,mcc310.pub.3gppnetwork.org
@@ -19,21 +19,21 @@ payload:
   - DOMAIN-SUFFIX,epc.att-idns.net
   
   # PT
-  # - +.m-team.cc
-  # - +.m-team.io
-  # - +.hdsky.me
-  # - +.ptchdbits.co
-  # - +.springsunday.net
-  # - +.pterclub.net
-  # - +.totheglory.im
-  # - +.keepfrds.com
-  # - +.ourbits.club
-  # - +.hhanclub.top
-  # - +.hdfans.org
-  # - +.hddolby.com
-  # - +.pttime.org
-  # - +.dicmusic.com
-  # - +.btschool.club
-  # - +.agsvpt.com
-  # - +.ptsoulvoice.club
-  # - +.open.cd
+  # - DOMAIN-SUFFIX,m-team.cc
+  # - DOMAIN-SUFFIX,m-team.io
+  # - DOMAIN-SUFFIX,hdsky.me
+  # - DOMAIN-SUFFIX,ptchdbits.co
+  # - DOMAIN-SUFFIX,springsunday.net
+  # - DOMAIN-SUFFIX,pterclub.net
+  # - DOMAIN-SUFFIX,totheglory.im
+  # - DOMAIN-SUFFIX,keepfrds.com
+  # - DOMAIN-SUFFIX,ourbits.club
+  # - DOMAIN-SUFFIX,hhanclub.top
+  # - DOMAIN-SUFFIX,hdfans.org
+  # - DOMAIN-SUFFIX,hddolby.com
+  # - DOMAIN-SUFFIX,pttime.org
+  # - DOMAIN-SUFFIX,dicmusic.com
+  # - DOMAIN-SUFFIX,btschool.club
+  # - DOMAIN-SUFFIX,agsvpt.com
+  # - DOMAIN-SUFFIX,ptsoulvoice.club
+  # - DOMAIN-SUFFIX,open.cd
