@@ -138,6 +138,12 @@ payload:
   # Credit Sesame
   - DOMAIN-SUFFIX,creditsesame.com
 
+  # Credit.com
+  - DOMAIN-SUFFIX,credit.com
+
+  # Nav
+  - DOMAIN-SUFFIX,nav.com
+  
   # ==========================================
   # Cashback & Others
   # ==========================================
