@@ -8,10 +8,15 @@ payload:
   - +.omarea.com
   - +.services.googleapis.cn
   - +.xn--ngstr-lra8j.com
-  
-  # 金融
+
+    # 金融
   - +.wise.com
   - +.transferwise.com
+
+  # US Wi-Fi Calling
+  - DOMAIN-SUFFIX,mcc310.pub.3gppnetwork.org
+  - DOMAIN-SUFFIX,epc.att.net
+  - DOMAIN-SUFFIX,epc.att-idns.net
   
   # PT
   # - +.m-team.cc
