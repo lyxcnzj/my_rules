@@ -160,5 +160,8 @@ payload:
   # Shopback
   - DOMAIN-SUFFIX,shopback.com
 
+  # Kalshi
+  - DOMAIN-SUFFIX,kalshi.com
+
   # Cloudflare Challenges
   - DOMAIN-SUFFIX,challenges.cloudflare.com
