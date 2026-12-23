@@ -9,6 +9,8 @@ payload:
   - DOMAIN-SUFFIX,naixi.net
   - DOMAIN-SUFFIX,docofcard.com
   - DOMAIN-SUFFIX,invites.fun
+  - DOMAIN-SUFFIX,zero.cat
+
 
   # US Wi-Fi Calling
   - DOMAIN-SUFFIX,mcc310.pub.3gppnetwork.org
