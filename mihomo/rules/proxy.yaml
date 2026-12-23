@@ -10,7 +10,7 @@ payload:
   - DOMAIN-SUFFIX,docofcard.com
   - DOMAIN-SUFFIX,invites.fun
   - DOMAIN-SUFFIX,zero.cat
-
+  - DOMAIN-SUFFIX,tekqart.com
 
   # US Wi-Fi Calling
   - DOMAIN-SUFFIX,mcc310.pub.3gppnetwork.org
