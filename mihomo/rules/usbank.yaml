@@ -165,3 +165,8 @@ payload:
 
   # Cloudflare Challenges
   - DOMAIN-SUFFIX,challenges.cloudflare.com
+
+  # Carrier
+  - DOMAIN-SUFFIX,redpocket.com
+  - DOMAIN-SUFFIX,t-mobile.com
+
